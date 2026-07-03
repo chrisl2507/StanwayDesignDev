@@ -1,0 +1,6 @@
+/* Stanway Designs - furniture/statement.html overrides
+   Base styling lives in subpages.css. */
+
+.sp-hero-title {
+    font-size: clamp(3rem, 7vw, 6.5rem);
+}

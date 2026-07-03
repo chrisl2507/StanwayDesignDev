@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Stanway Designs | Nottingham</title>
+    <meta name="description" content="Shop handcrafted woodturning and timber pieces by Stanway Designs. Bowls, vessels, ring boxes and homeware - new stock added regularly.">
+    <meta name="keywords" content="buy wooden bowls, handcrafted timber homeware, woodturning for sale, Stanway Designs shop">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shop | Stanway Designs | Nottingham">
+    <meta property="og:description" content="Shop handcrafted woodturning and timber pieces by Stanway Designs. Bowls, vessels, ring boxes and homeware - new stock added regularly.">
+    <meta property="og:url" content="https://www.stanwaydesigns.co.uk/shop.html">
+    <link rel="canonical" href="https://www.stanwaydesigns.co.uk/shop.html">
+    <meta property="og:image" content="https://www.stanwaydesigns.co.uk/includes/images/Bespoke/Bowl_1.webp">
+    <meta property="og:site_name" content="Stanway Designs">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shop | Stanway Designs | Nottingham">
+    <meta name="twitter:description" content="Shop handcrafted woodturning and timber pieces by Stanway Designs. Bowls, vessels, ring boxes and homeware - new stock added regularly.">
+    <meta name="twitter:image" content="https://www.stanwaydesigns.co.uk/includes/images/Bespoke/Bowl_1.webp">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="includes/images/Logo/Logo.webp">
+
+    <!-- View Transitions for smooth page navigation -->
+    <meta name="view-transition" content="same-origin">
+
+    <!-- Fonts (non-render-blocking) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/shop-page.css">
+
+    </head>
+<body>
+    <!-- Navigation -->
+    <script src="nav.js" data-root=""></script>
+    <main id="main">
+
+    <!-- Page Header -->
+    <section class="shop-header">
+        <div class="container">
+            <span class="shop-header-label">Stanway Designs</span>
+            <h1 class="shop-header-title">The Shop</h1>
+            <p class="shop-header-sub">In-stock pieces, ready to leave the workshop</p>
+            <p class="shop-header-body">I make every piece by hand and list it here when it&rsquo;s ready. Click any piece to purchase securely. For commissions, use the <a href="contact.html">contact form</a>.</p>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="shop-filter-section">
+        <div class="container">
+            <div class="shop-filter-inner" role="tablist" aria-label="Filter by category">
+                <button class="shop-filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button class="shop-filter-btn" data-filter="bowls" role="tab" aria-selected="false">Bowls</button>
+                <button class="shop-filter-btn" data-filter="vessels" role="tab" aria-selected="false">Vessels</button>
+                <button class="shop-filter-btn" data-filter="ring-boxes" role="tab" aria-selected="false">Ring Boxes</button>
+                <button class="shop-filter-btn" data-filter="homeware" role="tab" aria-selected="false">Homeware</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="shop-grid-section">
+        <div class="container">
+
+            <p class="shop-loading" id="shop-loading">Loading pieces&hellip;</p>
+
+            <div class="shop-error" id="shop-error">
+                <p>Couldn&rsquo;t load the shop right now - please try again shortly.</p>
+                <p>In the meantime, <a href="contact.html">get in touch</a> to ask about available pieces.</p>
+            </div>
+
+            <div class="shop-empty" id="shop-empty">
+                <p>Nothing in the shop right now - new pieces are added regularly.</p>
+                <p><a href="https://instagram.com/StanwayDesigns" target="_blank" rel="noopener">Follow on Instagram</a> for a first look at new work.</p>
+            </div>
+
+            <div id="product-grid"></div>
+
+        </div>
+    </section>
+
+    <!-- Visit Full Shop -->
+    <!-- Commission CTA - promoted above the SumUp link (IA2) -->
+    <section class="shop-cta-section">
+        <div class="container-narrow">
+            <div class="cta-content">
+                <h2>Don&rsquo;t see what you&rsquo;re looking for?</h2>
+                <p>Commission a piece made specifically for you.</p>
+                <a href="contact.html" class="btn-primary">
+                    <span class="btn-text">Get in touch</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="shop-full-section">
+        <div class="container-narrow">
+            <h2 class="shop-full-heading">See everything</h2>
+            <p class="shop-full-body">New pieces added as they leave the workshop.</p>
+            <a href="https://sumup.link/stanwaydesigns" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <span class="btn-text">Visit the full shop</span>
+                <span class="btn-arrow">→</span>
+            </a>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="luxury-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Navigate</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="furniture.html">Furniture</a></li>
+                        <li><a href="joinery.html">Joinery</a></li>
+                        <li><a href="woodturning.html">Woodturning</a></li>
+                        <li><a href="restoration.html">Restoration &amp; Repair</a></li>
+                        <li><a href="replicas.html">Replicas &amp; Props</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="mailto:maxstanway@stanwaydesigns.co.uk">maxstanway@stanwaydesigns.co.uk</a></li>
+                        <li><a href="https://instagram.com/StanwayDesigns">@StanwayDesigns on Instagram</a></li>
+                        <li><a href="https://facebook.com/StanwayDesigns">@StanwayDesigns on Facebook</a></li>
+                        <li>Nottingham, UK</li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stanway Designs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="luxury.js"></script>
+
+    <script>
+    // CWV: yields before CSV parse to keep INP low
+    (function () {
+        var SHEET_ID = '19iJBDROuyRY3hUqzEa2Em6-LcgDhuR3CWuIbGtdL8pE';
+        var CSV_URL = 'https://docs.google.com/spreadsheets/d/' + SHEET_ID + '/gviz/tq?tqx=out:csv';
+        var grid      = document.getElementById('product-grid');
+        var loading   = document.getElementById('shop-loading');
+        var errorEl   = document.getElementById('shop-error');
+        var emptyEl   = document.getElementById('shop-empty');
+
+        /* ── CSV parser (handles quoted fields with embedded commas) ── */
+        function parseCSV(text) {
+            var rows = [];
+            var row = [];
+            var field = '';
+            var inQuotes = false;
+
+            for (var i = 0; i < text.length; i++) {
+                var ch   = text[i];
+                var next = text[i + 1];
+
+                if (inQuotes) {
+                    if (ch === '"' && next === '"') {
+                        field += '"';
+                        i++;
+                    } else if (ch === '"') {
+                        inQuotes = false;
+                    } else {
+                        field += ch;
+                    }
+                } else {
+                    if (ch === '"') {
+                        inQuotes = true;
+                    } else if (ch === ',') {
+                        row.push(field);
+                        field = '';
+                    } else if (ch === '\n') {
+                        row.push(field);
+                        rows.push(row);
+                        row = [];
+                        field = '';
+                    } else if (ch !== '\r') {
+                        field += ch;
+                    }
+                }
+            }
+            // flush trailing field/row
+            if (field !== '' || row.length > 0) {
+                row.push(field);
+                if (row.some(function (c) { return c.trim(); })) rows.push(row);
+            }
+
+            return rows;
+        }
+
+        /* ── Convert Google Drive share links to thumbnail URLs ── */
+        function resolveImageUrl(url) {
+            if (!url || !url.trim()) return '';
+            var m = url.match(/drive\.google\.com\/file\/d\/([^/?]+)/);
+            if (m) return 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w800';
+            return url.trim();
+        }
+
+        /* ── Security: SumUp URL validation ── */
+        function isSafeSumupUrl(url) {
+            if (!url || !url.trim()) return false;
+            try {
+                var parsed = new URL(url);
+                return parsed.protocol === 'https:' &&
+                       (parsed.hostname === 'sumup.link' ||
+                        parsed.hostname.endsWith('.sumup.com'));
+            } catch (e) {
+                return false;
+            }
+        }
+
+        /* ── Security: image URL validation ── */
+        function isSafeImageUrl(url) {
+            if (!url || !url.trim()) return false;
+            try {
+                var parsed = new URL(url);
+                return parsed.protocol === 'https:' &&
+                       (parsed.hostname === 'drive.google.com' ||
+                        parsed.hostname === 'lh3.googleusercontent.com' ||
+                        parsed.hostname.endsWith('.googleapis.com'));
+            } catch (e) {
+                return false;
+            }
+        }
+
+        /* ── Human-readable category label ── */
+        var CAT_LABELS = {
+            'bowls':      'Bowls',
+            'vessels':    'Vessels',
+            'ring-boxes': 'Ring Boxes',
+            'homeware':   'Homeware'
+        };
+
+        function catLabel(cat) {
+            return CAT_LABELS[cat] || cat;
+        }
+
+        /* ── Build a single product card DOM node ── */
+        function buildCard(p) {
+            var isSold  = ['true','yes','1','sold'].indexOf((p.sold || '').trim().toLowerCase()) !== -1;
+            var imgUrl  = resolveImageUrl(p.image_url);
+
+            var article = document.createElement('article');
+            article.className = 'shop-card' + (isSold ? ' sold' : '');
+            article.setAttribute('data-category', p.category);
+
+            /* Make card clickable if a slug is present */
+            if (p.slug) {
+                article.style.cursor = 'pointer';
+                article.addEventListener('click', function () {
+                    window.location.href = 'shop/product.html?p=' + encodeURIComponent(p.slug);
+                });
+            }
+
+            /* Image wrap */
+            var imgWrap = document.createElement('div');
+            imgWrap.className = 'shop-card-image';
+
+            if (imgUrl && isSafeImageUrl(imgUrl)) {
+                var img = document.createElement('img');
+                img.src     = imgUrl;
+                img.alt     = p.name;
+                img.loading = 'lazy';
+                img.decoding = 'async';
+                /* T2 - flag image as loaded so skeleton fades out */
+                if (img.complete && img.naturalWidth > 0) {
+                    imgWrap.classList.add('loaded');
+                } else {
+                    img.addEventListener('load', function () { imgWrap.classList.add('loaded'); }, { once: true });
+                    img.addEventListener('error', function () { imgWrap.classList.add('loaded'); }, { once: true });
+                }
+                imgWrap.appendChild(img);
+            } else {
+                imgWrap.classList.add('loaded');
+            }
+
+            if (isSold) {
+                var overlay = document.createElement('div');
+                overlay.className   = 'shop-card-sold-overlay';
+                overlay.textContent = 'Sold';
+                imgWrap.appendChild(overlay);
+            }
+
+            article.appendChild(imgWrap);
+
+            /* Card body */
+            var body = document.createElement('div');
+            body.className = 'shop-card-body';
+
+            var cat = document.createElement('span');
+            cat.className   = 'shop-card-category';
+            cat.textContent = catLabel(p.category);
+
+            var name = document.createElement('h3');
+            name.className   = 'shop-card-name';
+            name.textContent = p.name;
+
+            var timber = document.createElement('p');
+            timber.className   = 'shop-card-timber';
+            timber.textContent = p.timber;
+
+            var desc = document.createElement('p');
+            desc.className   = 'shop-card-desc';
+            desc.textContent = p.description;
+
+            var dims = document.createElement('p');
+            dims.className   = 'shop-card-dims';
+            dims.textContent = p.dimensions;
+
+            var footer = document.createElement('div');
+            footer.className = 'shop-card-footer';
+
+            var price = document.createElement('span');
+            price.className   = 'shop-card-price';
+            price.textContent = '\u00a3' + p.price;
+
+            var btn;
+            if (isSold) {
+                btn = document.createElement('span');
+                btn.className   = 'shop-card-buy sold-btn';
+                btn.textContent = 'Sold';
+            } else if (isSafeSumupUrl(p.sumup_url)) {
+                btn = document.createElement('a');
+                btn.className   = 'shop-card-buy';
+                btn.setAttribute('href', p.sumup_url);
+                btn.target      = '_blank';
+                btn.rel         = 'noopener noreferrer';
+                btn.textContent = 'Buy on SumUp \u2192';
+                /* Prevent card click from intercepting buy button */
+                btn.addEventListener('click', function (e) { e.stopPropagation(); });
+            } else {
+                btn = document.createElement('a');
+                btn.className   = 'shop-card-buy';
+                btn.setAttribute('href', 'contact.html');
+                btn.textContent = 'Contact to purchase \u2192';
+                btn.addEventListener('click', function (e) { e.stopPropagation(); });
+            }
+
+            footer.appendChild(price);
+            footer.appendChild(btn);
+
+            body.appendChild(cat);
+            body.appendChild(name);
+            body.appendChild(timber);
+            body.appendChild(desc);
+            body.appendChild(dims);
+            body.appendChild(footer);
+
+            article.appendChild(body);
+            return article;
+        }
+
+        /* ── Render products into the grid ── */
+        function renderProducts(products) {
+            loading.style.display = 'none';
+
+            if (!products.length) {
+                emptyEl.style.display = 'block';
+                return;
+            }
+
+            var frag = document.createDocumentFragment();
+            products.forEach(function (p) { frag.appendChild(buildCard(p)); });
+            grid.appendChild(frag);
+        }
+
+        /* ── Filter buttons ── */
+        document.querySelectorAll('.shop-filter-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var filter = this.getAttribute('data-filter');
+
+                document.querySelectorAll('.shop-filter-btn').forEach(function (b) {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-selected', 'false');
+                });
+                this.classList.add('active');
+                this.setAttribute('aria-selected', 'true');
+
+                document.querySelectorAll('#product-grid .shop-card').forEach(function (card) {
+                    card.style.display =
+                        (filter === 'all' || card.getAttribute('data-category') === filter)
+                        ? '' : 'none';
+                });
+            });
+        });
+
+        /* ── Fetch & parse CSV ── */
+        var idle = window.requestIdleCallback || function (cb) { return setTimeout(cb, 1); };
+        idle(function () { fetch(CSV_URL)
+            .then(function (res) {
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                return res.text();
+            })
+            .then(function (text) {
+                var rows = parseCSV(text);
+                if (rows.length < 2) {
+                    loading.style.display = 'none';
+                    emptyEl.style.display = 'block';
+                    return;
+                }
+
+                var headers  = rows[0].map(function (h) { return h.trim().toLowerCase(); });
+                var products = rows.slice(1)
+                    .filter(function (row) {
+                        return row.some(function (cell) { return cell.trim(); });
+                    })
+                    .map(function (row) {
+                        var obj = {};
+                        headers.forEach(function (h, i) {
+                            obj[h] = (row[i] || '').trim();
+                        });
+                        return obj;
+                    });
+
+                renderProducts(products);
+            })
+            .catch(function () {
+                loading.style.display = 'none';
+                errorEl.style.display = 'block';
+            });
+        });
+    }());
+    </script>
+
+    <script>if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js');</script>
+    <script type="speculationrules">{"prefetch":[{"source":"document","where":{"selector_matches":"a[href$='.html']"},"eagerness":"moderate"}]}</script>
+</body>
+</html>

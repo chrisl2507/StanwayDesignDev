@@ -1,0 +1,6 @@
+/* Stanway Designs - furniture/living-room.html overrides
+   Base styling lives in subpages.css. */
+
+.sp-hero-title {
+    font-size: clamp(3.5rem, 9vw, 7rem);
+}

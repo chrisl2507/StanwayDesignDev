@@ -1,0 +1,33 @@
+/* Stanway Designs - furniture/the-odyssey.html overrides
+   Base styling lives in subpages.css. This file is the diff. */
+
+/* Hero - image biased upward, larger title with bottom margin for price */
+.sp-hero-image img { object-position: center 30%; }
+.sp-hero-title {
+    font-size: clamp(3.5rem, 9vw, 7rem);
+    margin: 0 0 0.75rem;
+}
+
+/* Gallery - 2/4 columns, 3:4 portrait tiles, brass label / white title */
+.sp-gallery-section { padding: var(--space-3xl) 0; background: var(--charcoal); }
+.sp-gallery-section .section-label { color: var(--brass); }
+.sp-gallery-section .section-title { color: var(--white); }
+.sp-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+    margin-top: var(--space-2xl);
+}
+@media (min-width: 900px) {
+    .sp-gallery-grid { grid-template-columns: repeat(4, 1fr); }
+}
+.sp-gallery-item { overflow: hidden; aspect-ratio: 3 / 4; }
+.sp-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+    display: block;
+}
+.sp-gallery-item:hover img { transform: scale(1.04); }
